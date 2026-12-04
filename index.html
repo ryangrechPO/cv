@@ -1,10 +1,191 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Hello</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ryan Grech – Product Leader</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#131c2b; --paper:#f6f3ee; --green:#17a77a; --orange:#d9640f;
+  --ink:#171c26; --body:#3d4552; --muted:#8a909b; --rule:#d9d6d0;
+  --side-text:#c9d0db; --side-muted:#5d687a; --chip:#1b2638; --chip-line:#2e3a4e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:#e4e1db;color:var(--body);font-size:13px;line-height:1.5}
+.page{max-width:924px;margin:24px auto;display:grid;grid-template-columns:291px 1fr;background:var(--paper);box-shadow:0 2px 18px rgba(0,0,0,.18)}
+aside{background:var(--navy);color:var(--side-text);padding:48px 30px 40px}
+.avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 22px;background:#7c6fd6;border:3px solid #2b3c57;display:flex;align-items:center;justify-content:center;color:#fff;font-size:34px;font-weight:600}
+aside h1{color:#fff;font-size:26px;text-align:center;font-weight:700;letter-spacing:-.3px}
+.role{color:var(--green);text-align:center;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;margin:4px 0 26px;padding-bottom:26px;border-bottom:1px solid #222d40}
+aside h3{color:var(--green);font-size:10px;letter-spacing:2.2px;text-transform:uppercase;font-weight:600;margin:26px 0 12px}
+.contact div{display:flex;gap:10px;align-items:center;margin-bottom:10px;font-size:12.5px}
+.contact i{color:var(--green);font-style:normal;width:14px;text-align:center}
+.contact a{color:var(--side-text)}
+.skills li{list-style:none;position:relative;padding-left:14px;margin-bottom:8px;font-size:12.5px}
+.skills li:before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--chip-line);background:var(--chip);border-radius:5px;padding:5px 9px;font-size:11px;color:var(--side-text);display:inline-flex;align-items:center;gap:6px}
+.dot{width:12px;height:12px;border-radius:3px;display:inline-block}
+.interests li{list-style:none;color:var(--side-muted);font-size:12px;margin-bottom:7px}
+main{padding:40px 36px 36px 40px}
+.sec{display:flex;align-items:center;gap:14px;color:var(--green);font-size:10px;letter-spacing:2.2px;text-transform:uppercase;font-weight:600;margin:0 0 14px}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.about{border-left:3px solid var(--green);padding:2px 0 2px 16px;font-size:14px;line-height:1.65;color:var(--body);margin-bottom:26px}
+.job{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--rule)}
+.job:last-of-type{border-bottom:0}
+.head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.head h2{font-size:15px;color:var(--ink);font-weight:700}
+.date{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.co{color:var(--orange);font-weight:600;font-size:12px;margin:2px 0 6px}
+.job p{margin-bottom:4px}
+.job.dim p{color:#7f8590}
+.earlier{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin-bottom:26px}
+.earlier div{padding:8px 0;border-bottom:1px solid var(--rule)}
+.earlier .co{margin:0;font-size:11.5px}
+.earlier b{display:block;color:var(--ink);font-size:12.5px;font-weight:700}
+.earlier span{color:var(--muted);font-size:11.5px}
+.edu b{color:var(--ink);font-size:14px}
+.edu span{color:var(--muted);font-size:12px;display:block}
+@media(max-width:760px){
+  .page{grid-template-columns:1fr;margin:0}
+  main{padding:28px 22px}
+  .earlier{grid-template-columns:1fr}
+  .head{flex-direction:column;gap:0}
+}
+@media print{
+  body{background:none}
+  .page{margin:0;box-shadow:none;max-width:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
 </head>
 <body>
-    <h1>Hello world</h1>
+<div class="page">
+<aside>
+  <div class="avatar" aria-label="Profile photo placeholder">RG</div>
+  <h1>Ryan Grech</h1>
+  <div class="role">Product Leader</div>
+
+  <h3>Contact</h3>
+  <div class="contact">
+    <div><i>✉</i><a href="mailto:ryangrech@gmail.com">ryangrech@gmail.com</a></div>
+    <div><i>•</i><span>Malta, Europe</span></div>
+    <div><i>in</i><a href="#">LinkedIn Profile</a></div>
+  </div>
+
+  <h3>Core Skills</h3>
+  <ul class="skills">
+    <li>Product Strategy &amp; Vision</li>
+    <li>Cross-functional Team Leadership</li>
+    <li>Backlog &amp; Release Management</li>
+    <li>KPI Design &amp; Delivery Metrics</li>
+    <li>Stakeholder Communication</li>
+    <li>Player Journey &amp; UX</li>
+    <li>Operational Excellence</li>
+    <li>Agile / Lean Methodologies</li>
+  </ul>
+
+  <h3>iGaming Domains</h3>
+  <div class="chips">
+    <span class="chip">PAM</span><span class="chip">Casino</span><span class="chip">Sportsbook</span><span class="chip">Payments</span>
+    <span class="chip">KYC / AML</span><span class="chip">CRM</span><span class="chip">Responsible Gaming</span><span class="chip">Player Journeys</span>
+  </div>
+
+  <h3>Tooling</h3>
+  <div class="chips">
+    <span class="chip"><span class="dot" style="background:#2f6de0"></span>Atlassian</span>
+    <span class="chip"><span class="dot" style="background:#ee6a3c;border-radius:50%"></span>Postman</span>
+    <span class="chip"><span class="dot" style="background:#3b5fa8"></span>SQL</span>
+    <span class="chip"><span class="dot" style="background:#e0805a;border-radius:50%"></span>Claude</span>
+    <span class="chip"><span class="dot" style="background:#7b61ff;border-radius:50%"></span>Lovable</span>
+    <span class="chip"><span class="dot" style="background:#e5446d"></span>n8n</span>
+  </div>
+
+  <h3>Certifications</h3>
+  <ul class="skills">
+    <li>Lean Six Sigma — Green Belt</li>
+    <li>Responsible Gaming – iGaming Academy</li>
+    <li>Sportsbook Trading – iGaming Academy</li>
+    <li>CRM – iGaming Academy</li>
+  </ul>
+
+  <h3>Interests</h3>
+  <ul class="interests">
+    <li>AI prototyping &amp; tools</li>
+    <li>Orchestral composition (TV &amp; film)</li>
+    <li>Video editing</li>
+  </ul>
+</aside>
+
+<main>
+  <div class="sec">About</div>
+  <p class="about">Experienced B2B Product leader driving product strategy across the iGaming stack. Known for leading cross-functional teams, having a builder mindset, designing delivery infrastructure from scratch, fostering collaborative communication and owning various domains at scale, spanning PAM, CRM, KYC/AML, and Regulatory.</p>
+
+  <div class="sec">Experience</div>
+
+  <div class="job">
+    <div class="head"><h2>Product Team Lead</h2><span class="date">Jun 2026 — Present</span></div>
+    <div class="co">United Remote</div>
+    <p>Lead the product function, owning the vision and strategy behind a growing product suite and keeping the roadmap tightly aligned with business goals.</p>
+    <p>Mentor a team of Product Managers through discovery, prioritisation and feature delivery.</p>
+    <p>Partnering up with AI engineers and the QA team to develop a first class automation framework which is aimed at maintaining quality standards while reducing time to market, improving overall delivery.</p>
+    <p>Shaping the overall product team by consolidating the various product components into one cohesive roadmap.</p>
+  </div>
+
+  <div class="job">
+    <div class="head"><h2>Senior Product Owner</h2><span class="date">Nov 2025 — Jun 2026</span></div>
+    <div class="co">Gaming Innovation Group</div>
+    <p>Owned product vision across the PAM platform, spanning Rewards, KYC, AML, CRM, Responsible Gaming and Player Journeys.</p>
+    <p>Contributed to company-wide initiatives including new market entries, certification and client onboarding.</p>
+    <p>Led the onboarding of two new UKGC-licensed clients, one operating a multi-brand strategy across multiple product verticals.</p>
+    <p>Actively integrated AI practices into our daily workflow with heavy focus on feature prototyping and PM tooling.</p>
+  </div>
+
+  <div class="job">
+    <div class="head"><h2>Product Team Lead</h2><span class="date">Jan 2025 — Nov 2025</span></div>
+    <div class="co">Rivertech PLC</div>
+    <p>Led the strategic shift from tech-stack silos to cross-functional, outcome-oriented squads, spanning Player Acquisition &amp; Journey, Responsible Gambling, Payments, Rewards &amp; Benefits, CRM, and Gaming.</p>
+    <p>Rebuilt Confluence and JIRA infrastructure to support the new operating model, including a fully automated release management system (assignment, scheduling, rollback), moving from bi-weekly to multi-day releases.</p>
+    <p>Delivered continuous strategic recommendations to leadership, aligning product roadmap with business objectives.</p>
+    <p>Acted as a senior reference point across the product function, reviewing output of other Product Owners and mentoring incoming hires to raise the bar on specification quality and process rigour.</p>
+  </div>
+
+  <div class="job">
+    <div class="head"><h2>Senior Product Owner</h2><span class="date">Jan 2022 — Jan 2025</span></div>
+    <div class="co">Rivertech PLC</div>
+    <p>Operated well beyond the conventional PO title, designing future proof, productised solutions together with tech leadership, while being aware of strategic input typically associated with more senior positions.</p>
+    <p>Owned backlogs across Core Platform, Data, Backoffice, CRM, and Payments, running multiple workstreams in parallel.</p>
+    <p>Introduced a suite of JIRA automation rules, task templates and standardised release workflows, reducing overhead significantly across all teams.</p>
+    <p>Designed KPI frameworks to track velocity and capacity; reporting adopted at C-level for ongoing business performance reporting.</p>
+  </div>
+
+  <div class="job dim">
+    <div class="head"><h2>Product Owner</h2><span class="date">Oct 2019 — Jan 2022</span></div>
+    <div class="co">Rivertech PLC</div>
+    <p>Partnering with stakeholders and the Head of Product to drive strategy and execution. Turned requirements into clear docs, epics, and user stories, led UX/UI concepts, and saw features through from development to user testing.</p>
+  </div>
+
+  <div class="job dim">
+    <div class="head"><h2>Product Owner</h2><span class="date">Jan 2017 — Oct 2019</span></div>
+    <div class="co">BIT8</div>
+    <p>Owned product delivery at a fast growing iGaming platform provider, working with well established clients across a wide variety of regulated markets for Casino, Sportsbook &amp; Lottery.</p>
+  </div>
+
+  <div class="sec" style="margin-top:18px">Earlier Career</div>
+  <div class="earlier">
+    <div><div class="co">Pharmacare Premium Ltd</div><b>R&amp;D Lab Manager</b><span>Oct 2014 — Dec 2016</span></div>
+    <div><div class="co">Baxter International Inc.</div><b>Validation Engineer</b><span>Oct 2012 — Oct 2014</span></div>
+    <div><div class="co">Baxter International Inc.</div><b>Senior QA Engineer → Section Manager</b><span>Jun 2010 — Jan 2012</span></div>
+    <div><div class="co">Baxter International Inc.</div><b>QA Engineer</b><span>Jan 2008 — Jun 2010</span></div>
+  </div>
+
+  <div class="sec">Education</div>
+  <div class="edu">
+    <div class="head"><b>B.Eng (Hons) — Engineering</b><span class="date">2012</span></div>
+    <span>University of Malta · Engineering Warrant No. 1125 (2012)</span>
+  </div>
+</main>
+</div>
 </body>
 </html>
